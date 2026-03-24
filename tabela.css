@@ -1,0 +1,74 @@
+* {
+    margin: 0%;
+}
+
+table{  width:90%;
+    height: 100vh;
+    margin: auto;}
+
+    td{
+        width:5% ;
+        height:7vh ;
+    }
+
+    h2{
+        text-align: center;
+    }
+.borda{
+    border: solid 1px black;
+}
+
+p{
+    text-align: center;
+}
+
+.verde{
+    border: solid 1px black;
+    background-color: rgb(44, 151, 44);
+}
+
+.rosa{
+    border: solid 1px black;
+    background-color: rgb(180, 100, 76);
+}
+
+
+.laranja{
+    border: solid 1px black;
+    background-color: rgb(231, 130, 15);
+}
+
+.amarelo{
+    border: solid 1px black;
+    background-color: rgb(224, 211, 21);   
+}
+
+.azul{
+    border: solid 1px black;
+    background-color: rgb(8, 32, 240); 
+}
+
+.azul-claro{
+    border: solid 1px black;
+    background-color: rgb(31, 178, 204); 
+}
+
+.verde-escuro{
+    border: solid 1px black;
+    background-color: rgb(11, 99, 80);
+}
+
+.cinza{
+    border: solid 1px black;
+    background-color: rgb(79, 92, 89);  
+}
+
+.ciano{
+    border: solid 1px black;
+    background-color: rgb(67, 139, 180); 
+}
+
+.rosaa{
+    border: solid 1px black;
+    background-color: rgb(196, 94, 196);
+}
